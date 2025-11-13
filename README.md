@@ -1,7 +1,7 @@
 # 🎬 Sora2 Video CLI
 
 A .NET console application for generating AI videos using OpenAI’s Sora-2 model.
-Built with `Spectre.Console` for a beautiful, interactive CLI experience.
+Built with `Spectre.Console` for a beautiful, interactive CLI experience and with `OpenAI` for communicating with the *OpenAI API*.
 
 ![dotnet](https://img.shields.io/badge/.NET-10.0-blueviolet?logo=dotnet&logoColor=white)
 ![spectre.console](https://img.shields.io/badge/Spectre.Console-Interactive%20CLI-green?logo=terminal&logoColor=white)
@@ -14,8 +14,8 @@ Built with `Spectre.Console` for a beautiful, interactive CLI experience.
 
 ## 🧰 Requirements
 
-- .NET 9 SDK or later
-- A valid **OpenAI API key** with access to the **Sora-2** model
+- .NET 10 SDK or later
+- A valid **OpenAI API key** with access to the **Sora-2**/**Sora-2 Pro** model
 - Internet connection (for API calls)
 
 ## ⚙️ Installation
@@ -49,12 +49,12 @@ The CLI will send the request to the OpenAI Video API, display a progress bar, a
 
 ```plain
 Sora2VideoCLI/
+├── Extensions/
+│   └── ClientResultExtensions.cs
 ├── Models/
-│   ├── CreateVideoRequest.cs
 │   └── VideoResponse.cs
 ├── Services/
-│   ├── ConsoleService.cs
-│   └── VideoApiClient.cs
+│   └── ConsoleService.cs
 ├── Program.cs
 └── README.md
 ```
