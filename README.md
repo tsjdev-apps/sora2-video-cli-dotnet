@@ -3,7 +3,7 @@
 A .NET console application for generating AI videos using OpenAI’s Sora-2 model.
 Built with `Spectre.Console` for a beautiful, interactive CLI experience.
 
-![dotnet](https://img.shields.io/badge/.NET-9.0-blueviolet?logo=dotnet&logoColor=white)
+![dotnet](https://img.shields.io/badge/.NET-10.0-blueviolet?logo=dotnet&logoColor=white)
 ![spectre.console](https://img.shields.io/badge/Spectre.Console-Interactive%20CLI-green?logo=terminal&logoColor=white)
 ![sora-2](https://img.shields.io/badge/OpenAI-Sora--2-black?logo=openai&logoColor=white)
 ![license](https://img.shields.io/badge/License-MIT-yellow.svg)
